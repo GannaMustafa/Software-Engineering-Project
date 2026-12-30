@@ -213,21 +213,6 @@ http://localhost:8000
 
 Depending on the local environment and route configuration, you may need to adjust the base URL or virtual-host document root. The separate `admin`, `Pet Health page`, and `Smart Marketplace Page` folders are repository-level paths and may require corresponding local URL paths and compatible relative paths.
 
-## Demo & Screenshots
-
-The repository contains separate UI and styling files for the main app, Pet Health page, Smart Marketplace page, and admin dashboard.
-
-Add verified screenshots to the repository (for example, `docs/images/`) and embed them here:
-
-```markdown
-![Paw Hubs home dashboard](docs/images/home-dashboard.png)
-![Pet Health dashboard](docs/images/pet-health.png)
-![Smart Marketplace](docs/images/smart-marketplace.png)
-![Admin dashboard](docs/images/admin-dashboard.png)
-```
-
-Only add screenshots that match the current version of the application.
-
 ## Security & Development Notes
 
 - The authentication service uses PHP password hashing and password verification APIs.
